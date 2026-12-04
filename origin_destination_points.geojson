@@ -3,7 +3,7 @@
 "name": "origin_destination_points",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "features": [
-{ "type": "Feature", "properties": { "point_type": "origin", "points_str": "45.536615, -122.385521" }, "geometry": { "type": "Point", "coordinates": [ -122.385520746550071, 45.536615245038824 ] } },
-{ "type": "Feature", "properties": { "point_type": "destination", "points_str": "45.499992, -122.418431" }, "geometry": { "type": "Point", "coordinates": [ -122.418431017263586, 45.499991588776311 ] } }
+{ "type": "Feature", "properties": { "point_type": "origin", "points_str": "45.386479, -122.611661" }, "geometry": { "type": "Point", "coordinates": [ -122.611661251220724, 45.386478687601986 ] } },
+{ "type": "Feature", "properties": { "point_type": "destination", "points_str": "45.448654, -122.588927" }, "geometry": { "type": "Point", "coordinates": [ -122.588927071124417, 45.448653577862274 ] } }
 ]
 }
